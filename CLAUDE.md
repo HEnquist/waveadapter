@@ -2,6 +2,8 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+@AGENTS.md
+
 ## Overview
 
 `waveadapter` is a small Rust library (edition 2024, MSRV 1.88) that reads and writes the WAV
