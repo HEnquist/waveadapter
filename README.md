@@ -228,6 +228,13 @@ The two raw path examples pair waveadapter with
 [audio-codec-algorithms](https://crates.io/crates/audio-codec-algorithms), a dev-dependency, since
 this crate does no codec work of its own. That seam is what they demonstrate.
 
+## Contributing
+
+Bug fixes and small changes can go straight to a pull request.
+For anything larger, open an issue first and wait for a reply from the maintainer before writing the code.
+A larger pull request without that discussion is closed.
+See the [contribution guidelines](https://github.com/HEnquist/waveadapter/blob/main/CONTRIBUTING.md).
+
 ## License
 
 Licensed under either of MIT or Apache-2.0 at your option.
